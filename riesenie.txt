@@ -1,1 +1,2 @@
-URL to my repository is: 
+URL to my repository is: https://github.com/IloveRe7/Fabik_kontrolka-a
+git clone <URL>
